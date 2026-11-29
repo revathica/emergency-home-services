@@ -1,34 +1,84 @@
+
 import React from 'react';
 import { Link } from 'react-router-dom';
+import './Footer.css';
 
 export default function Footer() {
   return (
-    <footer style={{ background: '#0f172a', color: '#94a3b8', padding: '2.5rem 1.5rem 1rem', marginTop: '3rem' }}>
-      <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '2rem' }}>
-        <div>
-          <h3 style={{ color: '#fff', marginBottom: '0.8rem' }}>🚨 Emergency Home Services</h3>
-          <p style={{ maxWidth: '300px', fontSize: '0.9rem' }}>Fast, reliable, and professional 24/7 home repair and maintenance services.</p>
+    <footer className="professional-footer">
+      <div className="footer-container">
+
+        {/* Company Information */}
+        <div className="footer-section footer-about">
+          <h2 className="footer-logo">
+            🚨 Emergency <span>Home</span>
+          </h2>
+          <p>
+            Your trusted partner for fast, reliable and professional
+            home repair and maintenance services.
+            We are committed to providing quality service whenever you need us.
+          </p>
+          <div className="footer-highlight">
+            <span>⚡</span> Fast Response | Reliable Service
+          </div>
         </div>
 
-        <div>
-          <h4 style={{ color: '#fff', marginBottom: '0.8rem' }}>Quick Links</h4>
-          <ul style={{ listStyle: 'none', padding: 0, lineHeight: '2' }}>
-            <li><Link to="/services" style={{ color: '#94a3b8', textDecoration: 'none' }}>Services</Link></li>
-            <li><Link to="/emergency" style={{ color: '#94a3b8', textDecoration: 'none' }}>Emergency Help</Link></li>
-            <li><Link to="/book" style={{ color: '#94a3b8', textDecoration: 'none' }}>Book Service</Link></li>
-            <li><Link to="/about" style={{ color: '#94a3b8', textDecoration: 'none' }}>About Us</Link></li>
+        {/* Quick Links */}
+        <div className="footer-section">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><Link to="/">Home</Link></li>
+            <li><Link to="/services">Our Services</Link></li>
+            <li><Link to="/emergency">Emergency Help</Link></li>
+            <li><Link to="/book">Book a Service</Link></li>
+            <li><Link to="/about">About Us</Link></li>
+            <li><Link to="/contact">Contact Us</Link></li>
           </ul>
         </div>
 
-        <div>
-          <h4 style={{ color: '#fff', marginBottom: '0.8rem' }}>Contact Info</h4>
-          <p style={{ fontSize: '0.9rem' }}>📞 Phone: +91 98765 43210</p>
-          <p style={{ fontSize: '0.9rem' }}>✉️ Email: support@emergencyhome.com</p>
+        {/* Services */}
+        <div className="footer-section">
+          <h3>Our Services</h3>
+          <ul>
+            <li><span>🔧</span> Plumbing</li>
+            <li><span>⚡</span> Electrical</li>
+            <li><span>❄️</span> AC Repair</li>
+            <li><span>🛠️</span> Appliance Repair</li>
+            <li><span>🪚</span> Carpentry</li>
+            <li><span>🎨</span> Home Painting</li>
+          </ul>
         </div>
+
+        {/* Contact Information */}
+        <div className="footer-section footer-contact">
+          <h3>Contact Information</h3>
+          <p>
+            <span>📞</span>
+            <a href="tel:+919876543210">+91 98765 43210</a>
+          </p>
+          <p>
+            <span>✉️</span>
+            <a href="mailto:support@emergencyhome.com">
+              support@emergencyhome.com
+            </a>
+          </p>
+          <p>
+            <span>🕒</span> Available 24/7 for emergencies
+          </p>
+          <Link to="/contact" className="footer-contact-btn">
+            Get in Touch →
+          </Link>
+        </div>
+
       </div>
 
-      <div style={{ textAlign: 'center', borderTop: '1px solid #1e293b', marginTop: '2rem', paddingTop: '1rem', fontSize: '0.85rem' }}>
-        © 2026 Emergency Home Services. All rights reserved.
+      {/* Bottom Footer */}
+      <div className="footer-bottom">
+        <p>
+          © {new Date().getFullYear()} Emergency Home Services.
+          All Rights Reserved.
+        </p>
+        <p>Designed for Fast & Reliable Home Services ❤️</p>
       </div>
     </footer>
   );
