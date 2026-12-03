@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import './AdminDashboard.css';
 
 const API_URL = "https://emergency-home-services-api.onrender.com/api";
 
@@ -466,13 +467,14 @@ const handleDeleteWorker = async (worker) => {
 
   return (
     <div
-      style={{
-        padding: "40px 20px",
-        minHeight: "80vh",
-        maxWidth: "1200px",
-        margin: "0 auto",
-      }}
-    >
+  className="admin-dashboard"
+  style={{
+    padding: "40px 20px",
+    minHeight: "80vh",
+    maxWidth: "1200px",
+    margin: "0 auto",
+  }}
+>
       {/* TITLE */}
 
       <h1
@@ -512,7 +514,7 @@ const handleDeleteWorker = async (worker) => {
           No bookings available right now.
         </p>
       ) : (
-        <div style={{ overflowX: "auto" }}>
+       <div className="admin-table-wrapper" style={{ overflowX: "auto" }}>
           <table
             style={{
               width: "100%",
@@ -1022,7 +1024,7 @@ const handleDeleteWorker = async (worker) => {
             No workers added yet.
           </p>
         ) : (
-          <div style={{ overflowX: "auto" }}>
+          <div className="admin-table-wrapper" style={{ overflowX: "auto" }}>
             <table
               style={{
                 width: "100%",
@@ -1207,7 +1209,7 @@ const handleDeleteWorker = async (worker) => {
             No contact messages available.
           </p>
         ) : (
-          <div style={{ overflowX: "auto" }}>
+          <div className="admin-table-wrapper" style={{ overflowX: "auto" }}>
             <table
               style={{
                 width: "100%",

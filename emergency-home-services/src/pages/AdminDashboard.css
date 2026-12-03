@@ -1,0 +1,130 @@
+
+/* Admin Dashboard Responsive Design */
+
+.admin-dashboard {
+  width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.admin-dashboard * {
+  box-sizing: border-box;
+}
+
+.admin-dashboard h1,
+.admin-dashboard h2,
+.admin-dashboard h3 {
+  overflow-wrap: anywhere;
+}
+
+.admin-dashboard .admin-table-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.admin-dashboard table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+}
+
+.admin-dashboard th,
+.admin-dashboard td {
+  padding: 12px;
+  text-align: left;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+
+.admin-dashboard input:not([type="checkbox"]),
+.admin-dashboard select {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.admin-dashboard button {
+  min-height: 38px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.admin-dashboard form {
+  max-width: 100%;
+  width: 100%;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 25px 15px !important;
+  }
+
+  .admin-dashboard h1 {
+    font-size: 26px !important;
+  }
+
+  .admin-dashboard h2 {
+    font-size: 20px !important;
+  }
+
+  .admin-dashboard .admin-table-wrapper {
+    margin-bottom: 25px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .admin-dashboard {
+    padding: 20px 10px !important;
+  }
+
+  .admin-dashboard h1 {
+    font-size: 23px !important;
+  }
+
+  .admin-dashboard h2 {
+    font-size: 19px !important;
+  }
+
+  .admin-dashboard h3 {
+    font-size: 17px;
+  }
+
+  .admin-dashboard form {
+    padding: 14px !important;
+  }
+
+  .admin-dashboard input:not([type="checkbox"]),
+  .admin-dashboard select {
+    font-size: 14px;
+    min-height: 44px;
+  }
+
+  .admin-dashboard button {
+    font-size: 13px;
+    padding: 9px 11px !important;
+  }
+
+  .admin-dashboard .admin-table-wrapper {
+    border: 1px solid #e2e8f0;
+  }
+
+  .admin-dashboard th,
+  .admin-dashboard td {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .admin-dashboard label {
+    font-size: 14px;
+  }
+}
