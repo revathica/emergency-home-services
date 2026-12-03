@@ -26,7 +26,14 @@ export default function Login() {
     // ADMIN LOGIN
     // =========================
     if (username === "admin" && password === "123") {
-      navigate("/admin");
+     
+      localStorage.setItem('userRole', 'admin');
+      localStorage.setItem('adminName', 'Admin');
+
+      window.dispatchEvent(new Event('authChange'));
+
+      navigate('/admin');
+
       return;
     }
 
@@ -112,7 +119,13 @@ export default function Login() {
     );
 
     // Go to Worker Dashboard
-    navigate("/worker");
+   
+      localStorage.setItem('userRole', 'worker');
+
+      window.dispatchEvent(new Event('authChange'));
+
+      navigate('/worker');
+
   };
 
   return (

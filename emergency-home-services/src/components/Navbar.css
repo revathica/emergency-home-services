@@ -128,3 +128,35 @@
     font-size: 24px;
   }
 }
+
+/* Professional Logout Button */
+
+.nav-logout-btn {
+  background: #dc2626;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.nav-logout-btn:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);
+}
+
+.nav-links li {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .nav-logout-btn {
+    width: 100%;
+    margin-top: 8px;
+  }
+}
